@@ -1,0 +1,6 @@
+{
+  "name": "Huzur Bakım",
+  "description": "Sade, saygılı ve fotoğraflı raporlama sunan mezar bakım ve düzenleme hizmeti talep uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
